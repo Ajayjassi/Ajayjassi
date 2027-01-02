@@ -22,10 +22,23 @@
 
 </div>
 
+<div align="center">
+
+## 🛴 Latest: Three-Wheel Family Scooter
+
+<a href="https://github.com/Ajayjassi/three-wheel-family-scooter"><img src="https://raw.githubusercontent.com/Ajayjassi/three-wheel-family-scooter/main/images/film.webp" alt="Film of the three-wheel family scooter: park ride, line drawing turning into the scooter, parts flying together and close-ups" width="100%"/></a>
+
+*A leaning design study: 359 parts modelled in SolidWorks, filmed in Blender. Educational project.*
+
+[Watch with sound](https://github.com/Ajayjassi/three-wheel-family-scooter/blob/main/video/family_scooter_marketing.mp4) · [How it was designed](https://github.com/Ajayjassi/three-wheel-family-scooter/blob/main/video/scooter_explainer.mp4)
+
+</div>
+
 ## 🌌 Featured Builds
 
 | Project | What it is | Stack | Status |
 |:---|:---|:---|:---:|
+| [**Three-Wheel Family Scooter**](https://github.com/Ajayjassi/three-wheel-family-scooter) | Leaning three-wheel scooter with a child seat, modelled part by part and filmed; educational design study | `SolidWorks` `Blender` `Python` | 🎨 Concept |
 | [**Interactive 3D Universe**](https://github.com/Ajayjassi/Interactive-3D-visualization-of-the-universe-with-NASA-data) | Real-time interactive 3D simulation of celestial bodies driven by live NASA astrophysics telemetry | `Three.js` `WebGL` `NASA API` `TypeScript` | 🌟 Active |
 | [**Bioacoustic Bird Reader**](https://github.com/Ajayjassi/bioacoustic-bird-reader) | Audio spectrogram analysis, feature extraction & neural classification for wildlife vocalizations | `Python` `Librosa` `PyTorch` `NumPy` | ⚡ Active |
 | [**Aaryan's World**](https://github.com/Ajayjassi/aaryans-world) | Spatial exploratory 3D visualization and simulation environment with astronomical dynamics | `Three.js` `WebGL` `GLSL` `Vite` | 🚀 Released |
